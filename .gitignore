@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Go binaries (in project root, not cmd/)
+/voicepipe
+/voicehub
+
+# OS
+.DS_Store
+
+# Audio temp files
+*.wav
